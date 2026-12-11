@@ -1,8 +1,63 @@
 {
-  "generated_at": "2026-12-11T02:02:30.687489",
+  "generated_at": "2026-12-11T15:41:14.312521",
   "recently_expired_days": 7,
   "count": 25,
   "opportunities": [
+    {
+      "id": 55499,
+      "opid": 55499,
+      "title": "ONE SPOT LEFT! Final Chance to Join Our Team Volunteering in Bulgaria!",
+      "location": "ALEXANDER STAMBOLIYSKI 239 BLVD, ENT. B, FLOOR 2, OFFICE 6, SOFIA, Bulgaria",
+      "country": "BG",
+      "town": "SOFIA",
+      "activity_type": "Volunteering teams",
+      "start_date": "2027-01-15",
+      "end_date": "2027-03-08",
+      "deadline": "2026-12-11",
+      "eligible_countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "eligibility_known": true,
+      "topics": [
+        "Community and inclusion",
+        "Social challenges",
+        "Citizenship and democratic participation",
+        "Education and training",
+        "Working against discrimination (including gender discrimination)"
+      ],
+      "project_code": "2026-1-BG01-ESC51-VTJ-000401138",
+      "created": "2026-12-07T08:47:53",
+      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/WhatsApp-Image-2026-09-30-at-13.25.07.jpeg?itok=sj4zQatQ",
+      "url": "https://youth.europa.eu/solidarity/opportunity/55499_en",
+      "last_seen": "2026-12-11T15:37:12.146221",
+      "reason": "No longer present in the active opportunity list."
+    },
     {
       "id": 55497,
       "opid": 55497,
@@ -63,7 +118,7 @@
       "created": "2026-12-05T13:41:49",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55497_en",
-      "last_seen": "2026-12-11T01:58:41.277825",
+      "last_seen": "2026-12-11T15:37:12.146216",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -100,7 +155,7 @@
       "created": "2026-12-03T13:04:48",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/spbt-english.jpg?itok=1AbwewO_",
       "url": "https://youth.europa.eu/solidarity/opportunity/55480_en",
-      "last_seen": "2026-12-11T01:58:41.277810",
+      "last_seen": "2026-12-11T15:37:12.146204",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -125,7 +180,7 @@
       "created": "2026-12-03T10:29:48",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Cucujaes-Logo-vertical_cores_RGB-%283%29_27.png?itok=24y7Yhva",
       "url": "https://youth.europa.eu/solidarity/opportunity/55472_en",
-      "last_seen": "2026-12-11T01:58:41.277793",
+      "last_seen": "2026-12-11T15:37:12.146190",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -153,7 +208,7 @@
       "created": "2024-10-23T11:52:12",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-concordia.jpg?itok=jqOPtCYb",
       "url": "https://youth.europa.eu/solidarity/opportunity/43020_en",
-      "last_seen": "2026-12-11T01:58:41.277767",
+      "last_seen": "2026-12-11T15:37:12.146167",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -207,7 +262,7 @@
       "created": "2026-11-30T11:32:32",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Falusi_Fortelyok_Iskolaja_logo_verziok_01-05%281%29.png?itok=sp6IKmrk",
       "url": "https://youth.europa.eu/solidarity/opportunity/55420_en",
-      "last_seen": "2026-12-11T01:58:41.277742",
+      "last_seen": "2026-12-11T15:37:12.146145",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -271,7 +326,7 @@
       "created": "2026-11-30T12:09:28",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Illustration-Adra-Serbia_19.png?itok=HVMeyMSN",
       "url": "https://youth.europa.eu/solidarity/opportunity/55419_en",
-      "last_seen": "2026-12-11T01:58:41.277739",
+      "last_seen": "2026-12-11T15:37:12.146142",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -335,7 +390,7 @@
       "created": "2026-11-30T12:06:05",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Illustration-Adra-Serbia_19.png?itok=HVMeyMSN",
       "url": "https://youth.europa.eu/solidarity/opportunity/55418_en",
-      "last_seen": "2026-12-11T01:58:41.277736",
+      "last_seen": "2026-12-11T15:37:12.146139",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -400,7 +455,7 @@
       "created": "2026-11-30T12:01:50",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Illustration-Adra-Serbia_19.png?itok=HVMeyMSN",
       "url": "https://youth.europa.eu/solidarity/opportunity/55417_en",
-      "last_seen": "2026-12-11T01:58:41.277733",
+      "last_seen": "2026-12-11T15:37:12.146136",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -465,72 +520,7 @@
       "created": "2026-11-30T11:10:16",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Illustration-Adra-Serbia_19.png?itok=HVMeyMSN",
       "url": "https://youth.europa.eu/solidarity/opportunity/55416_en",
-      "last_seen": "2026-12-11T01:58:41.277731",
-      "reason": "No longer present in the active opportunity list."
-    },
-    {
-      "id": 55413,
-      "opid": 55413,
-      "title": "Inclusive Education & Care Volunteer",
-      "location": "8 MILES HOIMA ROAD, KAMPALA, Uganda",
-      "country": "UG",
-      "town": "KAMPALA",
-      "activity_type": "Individual volunteering",
-      "start_date": "2027-01-01",
-      "end_date": "2028-12-31",
-      "deadline": "2026-12-10",
-      "eligible_countries": [
-        "AT",
-        "BE",
-        "BG",
-        "CY",
-        "CZ",
-        "DE",
-        "DK",
-        "EE",
-        "ES",
-        "FI",
-        "FR",
-        "GF",
-        "GP",
-        "GR",
-        "HR",
-        "HU",
-        "IE",
-        "IS",
-        "IT",
-        "LI",
-        "LT",
-        "LU",
-        "LV",
-        "MF",
-        "MK",
-        "MQ",
-        "MT",
-        "NL",
-        "PL",
-        "PT",
-        "RE",
-        "RO",
-        "SE",
-        "SI",
-        "SK",
-        "TR",
-        "YT"
-      ],
-      "eligibility_known": true,
-      "topics": [
-        "Community and inclusion",
-        "Democracy and participation",
-        "Health and wellbeing",
-        "Humanitarian aid and development",
-        "Learning and work"
-      ],
-      "project_code": "2025-1-EACEA-VOLUN-101252203",
-      "created": "2026-11-30T10:52:02",
-      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Illustration-Adra-Serbia_19.png?itok=HVMeyMSN",
-      "url": "https://youth.europa.eu/solidarity/opportunity/55413_en",
-      "last_seen": "2026-12-11T01:58:41.277725",
+      "last_seen": "2026-12-11T15:37:12.146134",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -577,7 +567,7 @@
       "created": "2026-12-04T12:23:45",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/peco_1.png?itok=wy66_twq",
       "url": "https://youth.europa.eu/solidarity/opportunity/55486_en",
-      "last_seen": "2026-12-11T01:58:41.277815",
+      "last_seen": "2026-12-11T15:37:12.146208",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -613,7 +603,7 @@
       "created": "2026-12-03T12:04:17",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Cucujaes-Logo-vertical_cores_RGB-%283%29_27.png?itok=24y7Yhva",
       "url": "https://youth.europa.eu/solidarity/opportunity/55478_en",
-      "last_seen": "2026-12-11T01:58:41.277800",
+      "last_seen": "2026-12-11T15:37:12.146196",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -660,7 +650,7 @@
       "created": "2026-06-11T23:01:33",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-YD_2.png?itok=fHEmCOW8",
       "url": "https://youth.europa.eu/solidarity/opportunity/52541_en",
-      "last_seen": "2026-12-11T01:58:41.277822",
+      "last_seen": "2026-12-11T15:37:12.146214",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -728,7 +718,7 @@
       "created": "2026-12-04T15:04:29",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55489_en",
-      "last_seen": "2026-12-11T01:58:41.277817",
+      "last_seen": "2026-12-11T15:37:12.146210",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -793,7 +783,7 @@
       "created": "2026-12-02T17:02:20",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55466_en",
-      "last_seen": "2026-12-11T01:58:41.277785",
+      "last_seen": "2026-12-11T15:37:12.146183",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -861,7 +851,7 @@
       "created": "2026-12-02T16:56:57",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55465_en",
-      "last_seen": "2026-12-11T01:58:41.277782",
+      "last_seen": "2026-12-11T15:37:12.146180",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -924,7 +914,7 @@
       "created": "2026-12-01T12:12:02",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55433_en",
-      "last_seen": "2026-12-11T01:58:41.277755",
+      "last_seen": "2026-12-11T15:37:12.146157",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -955,7 +945,7 @@
       "created": "2026-12-01T09:49:20",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Culture-a-way-to-integration_0.jpg?itok=4ShDTWXo",
       "url": "https://youth.europa.eu/solidarity/opportunity/55430_en",
-      "last_seen": "2026-12-11T01:58:41.277750",
+      "last_seen": "2026-12-11T15:37:12.146153",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1023,7 +1013,7 @@
       "created": "2026-12-02T22:31:23",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/organisation-logos/orig.png?itok=XwjB1pgh",
       "url": "https://youth.europa.eu/solidarity/opportunity/55468_en",
-      "last_seen": "2026-12-11T01:58:41.277788",
+      "last_seen": "2026-12-11T15:37:12.146186",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1075,7 +1065,7 @@
       "created": "2026-12-02T13:12:39",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/peco_1.png?itok=wy66_twq",
       "url": "https://youth.europa.eu/solidarity/opportunity/55462_en",
-      "last_seen": "2026-12-11T01:58:41.277779",
+      "last_seen": "2026-12-11T15:37:12.146177",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1126,7 +1116,7 @@
       "created": "2026-12-02T13:04:37",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/peco_1.png?itok=wy66_twq",
       "url": "https://youth.europa.eu/solidarity/opportunity/55460_en",
-      "last_seen": "2026-12-11T01:58:41.277774",
+      "last_seen": "2026-12-11T15:37:12.146172",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1177,7 +1167,7 @@
       "created": "2026-12-02T12:48:42",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/peco_1.png?itok=wy66_twq",
       "url": "https://youth.europa.eu/solidarity/opportunity/55459_en",
-      "last_seen": "2026-12-11T01:58:41.277771",
+      "last_seen": "2026-12-11T15:37:12.146170",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1234,7 +1224,7 @@
       "created": "2026-12-01T12:55:18",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-cb_3.jpg?itok=Dg2JCuhq",
       "url": "https://youth.europa.eu/solidarity/opportunity/55435_en",
-      "last_seen": "2026-12-11T01:58:41.277759",
+      "last_seen": "2026-12-11T15:37:12.146160",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1283,7 +1273,7 @@
       "created": "2026-12-01T10:48:53",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/unnamed_37.png?itok=JoGd4ThE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55431_en",
-      "last_seen": "2026-12-11T01:58:41.277753",
+      "last_seen": "2026-12-11T15:37:12.146154",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -1351,7 +1341,7 @@
       "created": "2026-11-30T11:54:02",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55415_en",
-      "last_seen": "2026-12-11T01:58:41.277728",
+      "last_seen": "2026-12-11T15:37:12.146131",
       "reason": "No longer present in the active opportunity list."
     }
   ]
