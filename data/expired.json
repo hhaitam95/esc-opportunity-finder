@@ -1,8 +1,166 @@
 {
-  "generated_at": "2026-12-16T18:15:38.799186",
+  "generated_at": "2026-12-17T00:32:11.464256",
   "recently_expired_days": 7,
-  "count": 16,
+  "count": 17,
   "opportunities": [
+    {
+      "id": 55603,
+      "opid": 55603,
+      "title": "Move Your Finger",
+      "location": "62 B, Bratia Miladinovi str., Sofia, Bulgaria",
+      "country": "BG",
+      "town": "Sofia",
+      "activity_type": "Individual volunteering",
+      "start_date": "2027-03-01",
+      "end_date": "2027-09-30",
+      "deadline": "2026-12-16",
+      "eligible_countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FR",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "NL",
+        "PL",
+        "RO",
+        "SE",
+        "SK"
+      ],
+      "eligibility_known": true,
+      "topics": [
+        "Community and inclusion",
+        "Health and wellbeing",
+        "Physical education and sport",
+        "Working against discrimination (including gender discrimination)"
+      ],
+      "project_code": "2026-1-BG01-ESC51-VTJ-000402226",
+      "created": "2026-12-16T13:41:58",
+      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Football-Volunteer-Adventure-in-Bulgaria.jpg?itok=v-oP74lI",
+      "url": "https://youth.europa.eu/solidarity/opportunity/55603_en",
+      "last_seen": "2026-12-17T00:27:51.118385",
+      "reason": "No longer present in the active opportunity list."
+    },
+    {
+      "id": 55601,
+      "opid": 55601,
+      "title": "GAME CHANGERS, 2027",
+      "location": "62 B, Bratia Miladinovi str., Sofia, Bulgaria",
+      "country": "BG",
+      "town": "Sofia",
+      "activity_type": "Individual volunteering",
+      "start_date": "2027-03-01",
+      "end_date": "2027-09-30",
+      "deadline": "2026-12-16",
+      "eligible_countries": [
+        "AT",
+        "BE",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LV",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK"
+      ],
+      "eligibility_known": true,
+      "topics": [
+        "Community and inclusion",
+        "Learning and work",
+        "Social challenges",
+        "Education and training",
+        "Employment and entrepreneurship"
+      ],
+      "project_code": "2026-1-BG01-ESC51-VTJ-000402226",
+      "created": "2026-12-16T12:48:38",
+      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Football-Volunteer-Adventure-in-Bulgaria.jpg?itok=v-oP74lI",
+      "url": "https://youth.europa.eu/solidarity/opportunity/55601_en",
+      "last_seen": "2026-12-17T00:27:51.118383",
+      "reason": "No longer present in the active opportunity list."
+    },
+    {
+      "id": 55558,
+      "opid": 55558,
+      "title": "Eco-Volunteering in Italy: Education, Nature & Sustainable Living at the Hostel Monte Barro",
+      "location": "Galbiate, Italy",
+      "country": "IT",
+      "town": "Galbiate",
+      "activity_type": "Individual volunteering",
+      "start_date": "2027-01-08",
+      "end_date": "2027-07-31",
+      "deadline": "2026-12-16",
+      "eligible_countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "eligibility_known": true,
+      "topics": [
+        "Creativity and culture",
+        "Environment and climate",
+        "Health and wellbeing",
+        "Learning and work",
+        "Social challenges",
+        "Citizenship and democratic participation",
+        "Environment and natural protection",
+        "Health and wellbeing",
+        "Education and training",
+        "Employment and entrepreneurship",
+        "Creativity and culture",
+        "Physical education and sport",
+        "Working against discrimination (including gender discrimination)",
+        "Nutrition and subsistence agriculture",
+        "WASH (Water, sanitation and hygiene)",
+        "Support to local Small and Medium Enterprise"
+      ],
+      "project_code": "2025-1-IT03-ESC51-VTJ-000348011",
+      "created": "2026-12-11T17:48:45",
+      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
+      "url": "https://youth.europa.eu/solidarity/opportunity/55558_en",
+      "last_seen": "2026-12-17T00:27:51.118370",
+      "reason": "No longer present in the active opportunity list."
+    },
     {
       "id": 55533,
       "opid": 55533,
@@ -49,7 +207,7 @@
       "created": "2026-12-10T08:51:21",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/unnamed_37.png?itok=JoGd4ThE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55533_en",
-      "last_seen": "2026-12-16T18:11:36.430032",
+      "last_seen": "2026-12-17T00:27:51.118357",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -103,7 +261,7 @@
       "created": "2026-12-06T19:33:14",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/20250919-psientifica-logo-cor-descricao-horizontal_1.png?itok=fTcafthD",
       "url": "https://youth.europa.eu/solidarity/opportunity/55498_en",
-      "last_seen": "2026-12-16T18:11:36.430008",
+      "last_seen": "2026-12-17T00:27:51.118324",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -171,7 +329,7 @@
       "created": "2026-12-09T11:08:44",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55527_en",
-      "last_seen": "2026-12-16T18:11:36.430029",
+      "last_seen": "2026-12-17T00:27:51.118353",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -232,7 +390,7 @@
       "created": "2026-12-03T10:02:56",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Blue_trsp_0.png?itok=Igpmc-6E",
       "url": "https://youth.europa.eu/solidarity/opportunity/55471_en",
-      "last_seen": "2026-12-16T18:11:36.429980",
+      "last_seen": "2026-12-17T00:27:51.118286",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -262,7 +420,7 @@
       "created": "2026-12-08T08:53:00",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-new_2.png?itok=LWjmjihB",
       "url": "https://youth.europa.eu/solidarity/opportunity/55519_en",
-      "last_seen": "2026-12-16T18:11:36.430023",
+      "last_seen": "2026-12-17T00:27:51.118346",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -293,7 +451,7 @@
       "created": "2026-12-07T20:12:11",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-new_2.png?itok=LWjmjihB",
       "url": "https://youth.europa.eu/solidarity/opportunity/55513_en",
-      "last_seen": "2026-12-16T18:11:36.430021",
+      "last_seen": "2026-12-17T00:27:51.118342",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -367,7 +525,7 @@
       "created": "2020-01-01T20:17:08",
       "image_url": "https://youth.europa.eu/modules/custom/eyp_esc/images/esc-logo-en.png",
       "url": "https://youth.europa.eu/solidarity/opportunity/18146_en",
-      "last_seen": "2026-12-16T18:11:36.430019",
+      "last_seen": "2026-12-17T00:27:51.118340",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -423,7 +581,7 @@
       "created": "2026-12-05T07:41:53",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/logo-YD_2.png?itok=fHEmCOW8",
       "url": "https://youth.europa.eu/solidarity/opportunity/55494_en",
-      "last_seen": "2026-12-16T18:11:36.430004",
+      "last_seen": "2026-12-17T00:27:51.118318",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -488,7 +646,7 @@
       "created": "2026-12-07T12:48:51",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55506_en",
-      "last_seen": "2026-12-16T18:11:36.430016",
+      "last_seen": "2026-12-17T00:27:51.118334",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -543,7 +701,7 @@
       "created": "2026-12-07T08:47:53",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/WhatsApp-Image-2026-09-30-at-13.25.07.jpeg?itok=sj4zQatQ",
       "url": "https://youth.europa.eu/solidarity/opportunity/55499_en",
-      "last_seen": "2026-12-16T18:11:36.430011",
+      "last_seen": "2026-12-17T00:27:51.118327",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -606,7 +764,7 @@
       "created": "2026-12-05T13:41:49",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/nobordersblu_3.png?itok=xox1tCVE",
       "url": "https://youth.europa.eu/solidarity/opportunity/55497_en",
-      "last_seen": "2026-12-16T18:11:36.430006",
+      "last_seen": "2026-12-17T00:27:51.118321",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -657,7 +815,7 @@
       "created": "2026-12-03T15:47:46",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Capture-d%27ecran-2026-12-03-160012.png?itok=UaGGF82V",
       "url": "https://youth.europa.eu/solidarity/opportunity/55483_en",
-      "last_seen": "2026-12-16T18:11:36.429996",
+      "last_seen": "2026-12-17T00:27:51.118307",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -694,7 +852,7 @@
       "created": "2026-12-03T13:04:48",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/spbt-english.jpg?itok=1AbwewO_",
       "url": "https://youth.europa.eu/solidarity/opportunity/55480_en",
-      "last_seen": "2026-12-16T18:11:36.429993",
+      "last_seen": "2026-12-17T00:27:51.118302",
       "reason": "No longer present in the active opportunity list."
     },
     {
@@ -719,90 +877,7 @@
       "created": "2026-12-03T10:29:48",
       "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Cucujaes-Logo-vertical_cores_RGB-%283%29_27.png?itok=24y7Yhva",
       "url": "https://youth.europa.eu/solidarity/opportunity/55472_en",
-      "last_seen": "2026-12-16T18:11:36.429982",
-      "reason": "No longer present in the active opportunity list."
-    },
-    {
-      "id": 55486,
-      "opid": 55486,
-      "title": "ESC VOLUNTEERING in a residential center for unaccompanied foreign minors - TUIN",
-      "location": "via degli orefici 38/8, genova, Italy",
-      "country": "IT",
-      "town": "genova",
-      "activity_type": "Individual volunteering",
-      "start_date": "2027-01-10",
-      "end_date": "2027-05-31",
-      "deadline": "2026-12-09",
-      "eligible_countries": [
-        "AT",
-        "BE",
-        "BG",
-        "CZ",
-        "DE",
-        "DK",
-        "EE",
-        "ES",
-        "FI",
-        "FR",
-        "HU",
-        "IE",
-        "LV",
-        "NL",
-        "NO",
-        "PL",
-        "PT",
-        "SE",
-        "SI",
-        "SK"
-      ],
-      "eligibility_known": true,
-      "topics": [
-        "Community and inclusion",
-        "Reception and integration of refugees and migrants",
-        "Education and training",
-        "Working against discrimination (including gender discrimination)"
-      ],
-      "project_code": "2025-1-IT03-ESC51-VTJ-000347945",
-      "created": "2026-12-04T12:23:45",
-      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/peco_1.png?itok=wy66_twq",
-      "url": "https://youth.europa.eu/solidarity/opportunity/55486_en",
-      "last_seen": "2026-12-16T18:11:36.429997",
-      "reason": "No longer present in the active opportunity list."
-    },
-    {
-      "id": 55478,
-      "opid": 55478,
-      "title": "Volunteer at the Portuguese Red Cross (Long term)",
-      "location": "Rua do Mosteiro 2445, Vila de Cucujães, Oliveira de Azeméis, Portugal",
-      "country": "PT",
-      "town": "Vila de Cucujães, Oliveira de Azeméis",
-      "activity_type": "Individual volunteering",
-      "start_date": "2027-01-11",
-      "end_date": "2027-08-13",
-      "deadline": "2026-12-09",
-      "eligible_countries": [
-        "AT",
-        "BE",
-        "ES",
-        "HR",
-        "HU",
-        "IE",
-        "LT",
-        "LV",
-        "NO",
-        "SE",
-        "SI",
-        "SK"
-      ],
-      "eligibility_known": true,
-      "topics": [
-        "Community and inclusion"
-      ],
-      "project_code": "2025-1-PT02-ESC51-VTJ-000346249",
-      "created": "2026-12-03T12:04:17",
-      "image_url": "https://youth.europa.eu/sites/default/files/styles/medium/public/opportunity-images/Cucujaes-Logo-vertical_cores_RGB-%283%29_27.png?itok=24y7Yhva",
-      "url": "https://youth.europa.eu/solidarity/opportunity/55478_en",
-      "last_seen": "2026-12-16T18:11:36.429987",
+      "last_seen": "2026-12-17T00:27:51.118288",
       "reason": "No longer present in the active opportunity list."
     }
   ]
